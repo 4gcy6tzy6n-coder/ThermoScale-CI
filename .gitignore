@@ -1,0 +1,14 @@
+data/
+experiments/
+results/
+figures/
+manuscript/
+__pycache__/
+*.py[cod]
+*.json
+*.npz
+*.csv
+*.graphml
+*.pdf
+*.png
+.DS_Store
